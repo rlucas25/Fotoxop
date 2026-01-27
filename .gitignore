@@ -1,0 +1,9 @@
+# Arquivos compilados e executável
+*.o
+*.exe
+FotoXop.exe
+
+# Arquivos temporários de editor e sistema
+*.swp
+*~
+.DS_Store
